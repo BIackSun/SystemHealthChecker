@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SystemHealthChecker.Cli/SystemHealthChecker.Cli.csproj" />
+  <Project Path="SystemHealthChecker.Tests/SystemHealthChecker.Tests.csproj" />
+</Solution>
